@@ -27,7 +27,7 @@
             },
 
             playlists: {
-                1: {
+                  1: {
                         id: 1,
                         title: '',
                         songIds: [1, 2],
