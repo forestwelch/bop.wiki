@@ -1,8 +1,8 @@
-Welcome to the wiki for **It's a Bop!**
+Welcome to the wiki for **Bop**!
 
-# It's a Bop! Design Documents
+# **Bop** Design Documents
 
-[It's a Bop! live](https://htmlpreview.github.io/?https://github.com/nwelchr/its-a-bop/blob/master/index.html)
+[**Bop** live](https://htmlpreview.github.io/?https://github.com/nwelchr/its-a-bop/blob/master/index.html)
 + [MVP List](https://github.com/nwelchr/bop/wiki/MVP-List)
 + [Database Schema](https://github.com/nwelchr/bop/wiki/Database-Schema)
 + [Routes](https://github.com/nwelchr/bop/wiki/Routes)
