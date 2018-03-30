@@ -1,3 +1,5 @@
+![](https://ibb.co/npbBs7)
+
 Welcome to the wiki for **Bop**!
 
 # **Bop** Design Documents
