@@ -4,7 +4,7 @@ Welcome to the wiki for **Bop**!
 
 # **Bop** Design Documents
 
-[**Bop** live](https://htmlpreview.github.io/?https://github.com/nwelchr/its-a-bop/blob/master/index.html)
+[Bop live](https://htmlpreview.github.io/?https://github.com/nwelchr/its-a-bop/blob/master/index.html)
 + [MVP List](https://github.com/nwelchr/bop/wiki/MVP-List)
 + [Database Schema](https://github.com/nwelchr/bop/wiki/Database-Schema)
 + [Routes](https://github.com/nwelchr/bop/wiki/Routes)
