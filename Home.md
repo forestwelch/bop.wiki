@@ -1,4 +1,4 @@
-![](https://image.ibb.co/jr82zn/bop_logo_10.png)
+![](https://image.ibb.co/jr82zn/bop_logo_10.png =250x)
 
 Welcome to the wiki for **Bop**!
 
