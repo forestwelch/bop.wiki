@@ -1,6 +1,6 @@
 # MVP List
 
-**It's a Bop!**, a Spotify clone, is a music streaming service that allows users to search for and play songs, create and follow playlists, and interact with other users.
+**Bop**, a Spotify clone, is a music streaming service that allows users to stream and save tracks, create and follow playlists as well as artists and other users, and search through songs, artists, albums, and playlists.
 
 * Song/Playlist CRUD
 * Search
