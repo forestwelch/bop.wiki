@@ -1,4 +1,4 @@
-![](https://ibb.co/npbBs7)
+![](https://image.ibb.co/jr82zn/bop_logo_10.png)
 
 Welcome to the wiki for **Bop**!
 
