@@ -21,9 +21,7 @@
 ### Replay
 - Users can choose to automatically replay a song immediately after it ends, or automatically replay an entire playlist, album, or collection.
 ### Queue
-- Users can add songs to their queue while listening to music. The queue will contain the next songs on a playlist, album, or collection.
-### Radio
-- Users can initiate a radio 
+- Users can add songs to their queue while listening to music. The queue will contain the next songs on a playlist, album, or collection. 
 ### Keybinds
 - Users can play and pause songs with the spacebar.
 ### Accessibility and Appearance
