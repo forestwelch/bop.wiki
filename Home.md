@@ -1,4 +1,4 @@
-<a href="https://htmlpreview.github.io/?https://github.com/nwelchr/its-a-bop/blob/master/index.html><img src="https://image.ibb.co/jr82zn/bop_logo_10.png" width=75px></a>
+[<img src="https://image.ibb.co/jr82zn/bop_logo_10.png" width=50px />](https://htmlpreview.github.io/?https://github.com/nwelchr/its-a-bop/blob/master/index.html)
 
 Welcome to the wiki for **Bop**!
 
