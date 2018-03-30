@@ -1,4 +1,4 @@
-<img src="https://image.ibb.co/jr82zn/bop_logo_10.png" width=50px>
+<img src="https://image.ibb.co/jr82zn/bop_logo_10.png" width=75px>
 
 Welcome to the wiki for **Bop**!
 
