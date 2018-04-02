@@ -6,5 +6,5 @@
     * `Main`
     * `Footer`
 ## NavBar
-![Alt text](./wiki/images/wireframes/main_page.svg)
-<img src="./wiki/images/wireframes/main_page.svg">
+![Alt text](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/main_page.svg)
+<img src="https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/main_page.svg">
