@@ -160,7 +160,7 @@
         - `SongItem` ??
 
 ### Attempt at DRYer code:
-- 'ArtistPageContainer' + 'ArtistShow'
+- 'PageContainer' + 'PageShow'
   - Route: `/#/${passed_through_route}/passed_through_route_Id`
   - State: (passed in through route)
   - Components:
