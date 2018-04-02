@@ -79,21 +79,21 @@
   - State: `playlists`, `users[:id]`, `ui`
   - Components:
     - `CollectionPlaylistsIndexItem`
-    - Route: `/#/playlists/playlistId`
+    - Route: `/#/user/userId/playlist/playlistId`
     - State: `playlists[:id]`, `users[:id]`, `ui`
   - `CollectionSongsIndexContainer` + `CollectionSongsIndex`
     - Route: `/#/collection/songs`
     - State: `songs`, `users[:id]`, `ui`
     - Components:
       - `CollectionSongsIndexItem`
-      - Route: `/#/songs/songId` (? No individual song show page)
+      - Route: `/#/song/songId` (? No individual song show page)
       - State: `songs[:id]`, `users[:id]`, `ui`
   - `CollectionAlbumsIndexContainer` + `CollectionAlbumsIndex`
     - Route: `/#/albums`
     - State: `albums`, `users[:id]`, `ui`
     - Components:
       - `CollectionAlbumsIndexItem`
-      - Route: `/#/albums/albumId`
+      - Route: `/#/album/albumId`
       - State: `albums[:id]`, `users[:id]`, `ui`
 
 #### Bonus:
@@ -101,7 +101,7 @@
 - Route: `/#/collection/dailyMixes`
 - State: `playlists`, `users[:id]`, `ui`
   - `CollectionDailyMixIndexItem`
-  - Route: `/#/dailyMixes/dailyMixId`
+  - Route: `/#/dailyMix/dailyMixId`
   - State: `playlists[:id]`, `users[:id]`, `ui`
 
 (Note: The idea would be to create 4 playlists each time on a new day, with songs taken from a user's playlists. They would be organized by genre. For example, on a given day, there could be Pop, Rock, Hip Hop, and Folk daily mixes.)
@@ -125,7 +125,7 @@
 
 ## Playlist Show Page
 - 'PlaylistPageContainer' + 'PlaylistShow'
-  - Route: `/#/playlists/playlistId`
+  - Route: `/#/playlist/playlistId`
   - State: `playlistId`, `ui`, `errors.deletePlaylist`
   - Components:
     - `PlaylistIntro`
@@ -149,7 +149,7 @@
 
 ## Artist Show Page
 - 'ArtistPageContainer' + 'ArtistShow'
-  - Route: `/#/artists/artistId`
+  - Route: `/#/artist/artistId`
   - State: `artistId`, `ui`
   - Components:
     - `ArtistIntro`
