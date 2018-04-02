@@ -16,7 +16,7 @@
                   1: {
                         id: 1,
                         title: 'Nick Welch',
-                        genre: '',
+                        genre_id: [],
                         mp3Url: '...'
                         artistId: 5,
                         featuredArtistId: 3,
@@ -39,9 +39,10 @@
                   1: {
                         id: 1,
                         name: '',
-                        bio: '',
-                        genre: ''
+                        about: '',
+                        genre_id: [],
                         album_ids: [],
+                        imageUrl: '',
                   }
             },
             albums: {
@@ -55,12 +56,12 @@
       },
 
       ui: {
-            songBar: {
+            playBar: {
                   currentTrack: '',
                   nextTrack: '',
                   prevTrack: '',
                   currentlyPlaying: '', // true/false
-                  trackProgress: '', // some int between 0 and 1 for how far you are in the song
+                  trackProgress: '', // (0..1)
                   volume: '',
                   replayStatus: '', // noReplay, replayPlaylist, replaySong
                   shuffle: '', // true, false
@@ -82,3 +83,7 @@
       }
 }
 ```
+
+Things to discuss:
+- Would `genre` just be a constant somewhere containing strings of all the genres, and the `genre_id` would just index into that? Would we then have to make this `GENRES` constant global? *OR* would we not have a `genre_id` and just have a `genre` as a string (for `users`, )
+- `trackProgress` value between 0 and 1, with some sort of `parseTrackProgress()` instance method in my `PlayBarContainer`?
