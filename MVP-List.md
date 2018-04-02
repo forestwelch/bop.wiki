@@ -12,7 +12,7 @@
 - Users can browse through the library of artists, playlists, genres, and songs, playing individual songs or entire albums or playlists. A fixed now playing bar will allow the user to play and pause music, seek through a song, go to the next or previous song, and adjust the volume.
 ### 6. Following Playlists and Friending Users
 - Users will have a profile page with their public playlists. Users may follow other user's playlists and friend each other.
-### 7. Production README (04/13/2018, 0.5 days)
+### 7. Production README
 
 ## Bonus:
 ### Shuffle
