@@ -1,10 +1,4 @@
-# Component Hierarchy with Wireframes
-## Functional Component Hierarchy
-* `Root`
-  * `App`
-    * `NavBar`
-    * `Main`
-    * `Footer`
+# Wireframes
 
 ## Login Page
 ![Main Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/login_page.svg)
