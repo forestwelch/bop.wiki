@@ -6,3 +6,5 @@
     * `Main`
     * `Footer`
 ## NavBar
+![Alt text](./wiki/images/wireframes/main_page.svg)
+<img src="./wiki/images/wireframes/main_page.svg">
