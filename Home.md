@@ -8,6 +8,6 @@ Welcome to the wiki for **Bop**!
 + [MVP List](https://github.com/nwelchr/bop/wiki/MVP-List)
 + [Database Schema](https://github.com/nwelchr/bop/wiki/Database-Schema)
 + [Routes](https://github.com/nwelchr/bop/wiki/Routes)
-+ [Sample State](https://github.com/nwelchr/bop/wiki/Sample-State)
++ [Sample State Shape](https://github.com/nwelchr/bop/wiki/Sample-State-Shape)
 + [Component Hierarchy](https://github.com/nwelchr/bop/wiki/Component-Hierarchy)
 + [Wireframes](https://github.com/nwelchr/bop/wiki/Wireframes)
