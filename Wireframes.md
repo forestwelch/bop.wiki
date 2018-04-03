@@ -1,13 +1,13 @@
 # Wireframes
 
 ## Login Page
-![Main Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/login_page.svg)
+![Login Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/login_page.svg)
 
 ## Main Page
 ![Main Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/main_page.svg)
 
 ## Your Music Page
-![Main Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/your_music_page.svg)
+![Your Music Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/your_music_page.svg)
 
 ## Library Show Page
 ![Main Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/library_show_page.svg)
