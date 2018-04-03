@@ -79,7 +79,7 @@
   - State: `playlists`, `users[:id]`, `ui`
   - Components:
     - `CollectionPlaylistsIndexItem`
-    - Route: `/#/user/userId/playlist/playlistId`
+    - Route: `/#/playlist/playlistId`
     - State: `playlists[:id]`, `users[:id]`, `ui`
   - `CollectionSongsIndexContainer` + `CollectionSongsIndex`
     - Route: `/#/collection/songs`
@@ -89,12 +89,19 @@
       - Route: `/#/song/songId` (? No individual song show page)
       - State: `songs[:id]`, `users[:id]`, `ui`
   - `CollectionAlbumsIndexContainer` + `CollectionAlbumsIndex`
-    - Route: `/#/albums`
+    - Route: `/#/collection/albums`
     - State: `albums`, `users[:id]`, `ui`
     - Components:
       - `CollectionAlbumsIndexItem`
       - Route: `/#/album/albumId`
       - State: `albums[:id]`, `users[:id]`, `ui`
+  - `CollectionArtistsIndexContainer` + `CollectionArtistsIndex`
+    - Route: `/#/collection/artists`
+    - State: `artists`, `ui`
+    - Components:
+      - `CollectionArtistsIndexItem`
+      - Route: `/#/artist/artistId`
+      - State: `artists[:id]`, `ui`
 
 #### Bonus:
 - `CollectionDailyMixIndexContainer` + `CollectionDailyMixIndex`
@@ -118,13 +125,13 @@
 
 ## Playlist Creation
 - `NewPlaylistFormContainer` + `NewPlaylistForm`
-  - Route: `/#/new_playlist`
+  - Route: `/#/collection/playlist/new` (Technically, the Spotify website doesn't have a route, it's just a modal that loads...)
   - State: `playlists`, `errors.createPlaylist`
 
 ## Show Pages:
 
 ## Playlist Show Page
-- 'PlaylistPageContainer' + 'PlaylistShow'
+- `PlaylistPageContainer` + `PlaylistShow`
   - Route: `/#/playlist/playlistId`
   - State: `playlistId`, `ui`, `errors.deletePlaylist`
   - Components:
@@ -136,8 +143,8 @@
         - `SongItem` ??
 
 ## Album Show Page
-- 'AlbumPageContainer' + 'AlbumShow'
-  - Route: `/#/playlists/playlistId`
+- `AlbumPageContainer` + `AlbumShow`
+  - Route: `/#/playlist/playlistId`
   - State: `playlistId`, `ui`, `errors.deleteAlbum`
   - Components:
     - `AlbumIntro`
@@ -148,7 +155,7 @@
         - `SongItem` ??
 
 ## Artist Show Page
-- 'ArtistPageContainer' + 'ArtistShow'
+- `ArtistPageContainer` + `ArtistShow`
   - Route: `/#/artist/artistId`
   - State: `artistId`, `ui`
   - Components:
@@ -159,8 +166,20 @@
       - Components:
         - `SongItem` ??
 
+## User Show Page
+- `UserPageContainer` + `UserShow`
+  - Route: `/#/user/userId`
+  - State: `userId`, `ui`
+  - Components:
+    - `UserIntro`
+      - `FollowUser` link
+    - `UserContent`
+      - State: `playlists[:id]`, `songs[:id]`
+      - Components:
+        - `GenericIndexItem` / `SongItem` ?
+
 ### Attempt at DRYer code:
-- 'PageContainer' + 'PageShow'
+- `ArtistPageContainer` + `ArtistShow`
   - Route: `/#/${passed_through_route}/passed_through_route_Id`
   - State: (passed in through route)
   - Components:
@@ -190,5 +209,5 @@
 - Everything `ui` (would passing it around *everywhere* i.e. having basically every component know the current song make it easier to determine which buttons should be Play and which should be Pause, highlight `IndexItem`s, etc.?)... also, should I be passing in particular parts of the `ui` (e.g. `ui.songBar.currentTrack`)?
 - Should my wireframes be completely representative of my component hierarchy? (So much is repeated...)
 - Footer Bar: Since What is getting passed in is really consistent, should I just have a `FooterBarContainer` and `FooterBar` with one giant component where `songs[:id]`, (`queue`), and `ui` are passed down?
-- Should artists/albums/playlists accessed from my `collection` have the same path as those accessed from another avenue in my route? I.e. should I have `/#/collection/albums/albumId` *and* `/#/albums/albumId`? Or should I just have them both collapse into `/#/albums/albumId`? Another way to put it: is my `Route` always the same as the URL that displays for the user? If so, I would just want one link.
+- Should artists/albums/playlists accessed from my `collection` have the same path as those accessed from another avenue in my route? I.e. should I have `/#/collection/album/albumId` *and* `/#/album/albumId`? Or should I just have them both collapse into `/#/album/albumId`? Another way to put it: is my `Route` always the same as the URL that displays for the user? If so, I would just want one link.
 - `CollectionSongsIndexItem` -- No route? (No individual `song` show page) -- Also, DRYability of this?
