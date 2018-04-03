@@ -18,8 +18,8 @@
                         about: 'Raised in Harlem by a single mom while attending Manhattan's Fiorello H. LaGuardia High School of Music and Art, Azealia Banks' backstory reads like an alternate version of the musical drama Fame, only where the main character discovers her sexuality and...',
                         genreId: [1],
                         albumIds: [1, 2],
-                        imageUrl: 'azealia_banks_artist.png',
-                        backgroundArtworkUrl: 'azealia_banks_background.png'
+                        artistArtworkUrl: '/assets/images/artist_artworks/azealia_banks.png',
+                        backgroundArtworkUrl: '/assets/images/background_artworks/azealia_banks.png'
                   }
             },
             playlists: {
@@ -59,9 +59,9 @@
 
       ui: {
             playBar: {
-                  currTrack: '',
-                  nextTrack: '',
-                  prevTrack: '',
+                  currTrack: 'mmmbop.mp3',
+                  nextTrack: 'better_off_alone.mp3',
+                  prevTrack: 'baxabene_oxamu.mp3',
                   currPlaying: true,
                   trackProgress: 0.358, // (0..1)
                   volume: 0.7, // (0..1)
@@ -71,10 +71,18 @@
       },
 
       errors: {
-            session: ['Incorrect username or password.'],
-            addSong: ['This song has already been added.']
-            createPlaylist: ['Playlist name cannot be blank.']
-            deletePlaylist: ['You are not allowed to delete this playlist.']
+            playlistErrors: {
+                  createPlaylist: ['Playlist name cannot be blank.'],
+                  updatePlaylist: ['You do not have permission to modify this playlist.']
+                  deletePlaylist: ['You do not have permission to delete this playlist.']
+            },
+            sessionErrors: {
+                  login: ['Incorrect username or password.'],
+            },
+            songErrors: {
+                  addSong: ['This song has already been added to your library.']
+                  deleteSong: ['You cannot delete a song you have not added to your library.']
+            },
       },
 
       session: {
@@ -87,7 +95,7 @@
 ```
 
 Things to discuss:
-- Would `genre` just be a constant somewhere containing strings of all the genres, and the `genre_id` would just index into that? Would we then have to make this `GENRES` constant global? *OR* would we not have a `genre_id` and just have a `genre` as a string (for `users`, )
+- Would `genre` just be a constant somewhere containing strings of all the genres, and the `genreId` would just index into that? Would we then have to make this `GENRES` constant global? *OR* would we not have a `genreId` and just have a `genre` as a string (for `users`, )
 - `trackProgress` value between 0 and 1, with some sort of `parseTrackProgress()` instance method in my `PlayBarContainer`? And would it be under my `ui` or my `song` key?
 - `errors`
-- Would I say the `about` as an `about_id` and have that reference something else? (I guess it's not necessary, but it's just potentially a *lot* of text)
+- Would I say the `about` as an `aboutId` and have that reference something else? (I guess it's not necessary, but it's just potentially a *lot* of text)
