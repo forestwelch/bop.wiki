@@ -10,4 +10,3 @@ Welcome to the wiki for **Bop**!
 + [Routes](https://github.com/nwelchr/bop/wiki/Routes)
 + [Sample State Shape](https://github.com/nwelchr/bop/wiki/Sample-State-Shape)
 + [Component Hierarchy](https://github.com/nwelchr/bop/wiki/Component-Hierarchy)
-+ [Wireframes](https://github.com/nwelchr/bop/wiki/Wireframes)
