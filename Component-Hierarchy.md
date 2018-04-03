@@ -13,6 +13,10 @@
   - Route: `/#/login` and `/#/signup`
   - State: `errors.session` (`errors.login`?)
 
+## MainPage:
+
+![Main Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/main_page.svg)
+
 ## SideNavBar
 - `SideNavBar`
   - `SideNavIndex`
@@ -31,19 +35,6 @@
     - State: `songs[:id]`, `ui`
     - `VolumeBarContainer` + `VolumeBar`
     - State: `ui`
-
-  ### Bonus: Queue
-  - Note: Would be loaded from a toggle-able `queue` button in the `FooterBar`. It may need to be a modal superimposed on the current DOM because un-toggling it would bring you back to the same screen you were previously at. It also isn't accessible elsewhere in the app(?).
-  - `QueueContainer` + `Queue`
-    - Route: `/#/queue`
-    - State: `songs[:id]`, `queue`, `ui`
-    - Components:
-      - `QueueIndexItem` (**DRYer**: `SongIndexItem`?)
-      - State: `songs[:id]`, `ui`
-
-## MainPage:
-
-![Main Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/main_page.svg)
 
 ## Browse
 - `BrowseContainer` + `Browse`
@@ -76,6 +67,15 @@
     - Components:
       - `BrowseIndexItem`
       - State: (passed down through `<Route />`)
+
+### Bonus: Queue
+- Note: Would be loaded from a toggle-able `queue` button in the `FooterBar`. It may need to be a modal superimposed on the current DOM because un-toggling it would bring you back to the same screen you were previously at. It also isn't accessible elsewhere in the app(?).
+- `QueueContainer` + `Queue`
+   - Route: `/#/queue`
+   - State: `songs[:id]`, `queue`, `ui`
+   - Components:
+     - `QueueIndexItem` (**DRYer**: `SongIndexItem`?)
+     - State: `songs[:id]`, `ui`
 
 ## Your Music (Collection)
 
