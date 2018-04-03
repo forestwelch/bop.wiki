@@ -6,6 +6,9 @@
     - `FooterBar`
 
 ## Session
+
+![Login Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/login_page.svg)
+
 - `SessionFormContainer` + `SessionForm`
   - Route: `/#/login` and `/#/signup`
   - State: `errors.session` (`errors.login`?)
@@ -40,6 +43,8 @@
 
 ## MainPage:
 
+![Main Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/main_page.svg)
+
 ## Browse
 - `BrowseContainer` + `Browse`
   - `FeaturedIndexContainer` + `FeaturedIndex`
@@ -73,6 +78,9 @@
       - State: (passed down through `<Route />`)
 
 ## Your Music (Collection)
+
+![Your Music Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/your_music_page.svg)
+
 - `CollectionContainer` + `Collection`
   - `CollectionPlaylistsIndexContainer` + `CollectionPlaylistsIndex`
   - Route: `/#/collection/playlists`
@@ -130,6 +138,8 @@
 
 ## Show Pages:
 
+![Library Show Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/library_show_page.svg)
+
 ## Playlist Show Page
 - `PlaylistPageContainer` + `PlaylistShow`
   - Route: `/#/playlist/playlistId`
@@ -155,6 +165,9 @@
         - `SongItem` ??
 
 ## Artist Show Page
+
+![Artist Show Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/artist_show_page.svg)
+
 - `ArtistPageContainer` + `ArtistShow`
   - Route: `/#/artist/artistId`
   - State: `artistId`, `ui`
@@ -167,6 +180,9 @@
         - `SongItem` ??
 
 ## User Show Page
+
+![Main Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/user_profile_page.svg)
+
 - `UserPageContainer` + `UserShow`
   - Route: `/#/user/userId`
   - State: `userId`, `ui`
@@ -191,6 +207,9 @@
         - `SongItem` ??
 
 ## Music Search
+
+![Music Search Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/search_page.svg)
+
 - `SearchFormContainer` + `SearchForm`
   - Route: `/#/search`
   - State: `songs`, `albums`, `playlists`, `artists`
@@ -201,6 +220,10 @@
     - Components:
       - `SearchResultsIndexItem`
       - State: `songs[:id]`, `albums[:id]`, `playlists[:id]`, `artists[:id]`
+
+## Account Page Modal
+
+![Account Page](https://github.com/nwelchr/bop/blob/master/wiki/images/wireframes/account_page.svg)
 
 #### Things to discuss:
 - `/#/` vs. `/` as a route (in the lecture demo `/#/` wasn't used, but in the Bluebird example it is used...)
