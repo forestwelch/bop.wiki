@@ -9,4 +9,4 @@ Welcome to the wiki for **Bop**!
 + [Database Schema](https://github.com/nwelchr/bop/wiki/Database-Schema)
 + [Routes](https://github.com/nwelchr/bop/wiki/Routes)
 + [Sample State Shape](https://github.com/nwelchr/bop/wiki/Sample-State-Shape)
-+ [Component Hierarchy](https://github.com/nwelchr/bop/wiki/Component-Hierarchy)
++ [Component Hierarchy With Wireframes](https://github.com/nwelchr/bop/wiki/Component-Hierarchy-With-Wireframes)
