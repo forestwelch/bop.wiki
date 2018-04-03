@@ -7,14 +7,14 @@
 * `/browse/featured` - home page rendering featured playlists, etc. component
 * `/browse/genres` - home page rendering genres index component
 * `/collection/playlists` - index of playlists in user's collection
-* `/collection/playlists/new` - create a new playlist page
+* `/collection/playlists/new` - create a new playlist page (Technically, the Spotify website doesn't have a route, it's just a modal that loads...)
 * `/collection/songs` - index of songs in user's collection
 * `/collection/albums` - index of albums in user's collection
 * `/collection/artists` - index of artists in user's collection
 * `/artist/:artistId` - artist show page
 * `/album/:albumId` - album show page
 * `/user/:userId` - user profile page
-* `/user/:userId/playlist/:playlistId` - playlist show page for particular user
+* `/playlist/:playlistId` - playlist show page for particular user
 * `/search` - search index
 * `/search/results/query` - search results index (filtered by query)
 
@@ -26,7 +26,7 @@
 
 ### `users`
 
-* `GET /api/user/:user_id` - returns user information
+* `GET /api/user/:userId` - returns user information
 * `POST /api/users` - sign up
 
 ### `session`
@@ -37,23 +37,23 @@
 ### `songs`
 
 * `GET /api/songs` - returns all songs
-* `GET /api/song/:song_id` - returns specific track
+* `GET /api/song/:songId` - returns specific track
   genres
 * `GET /api/genres` - returns all genres
 * `GET /api/genre/:genre_id` - returns a specific genre
 
 ### `playlists`
 
-* `GET /api/user/:userId/playlists` - returns all playlists for a particular user
-* `GET /api/playlists/:playlist_id` - returns specific playlist
-* `POST /api/playlists` - create playlist
-* `PATCH /api/playlists/:playlist_id` - edit playlist
-* `DELETE /api/playlists/:playlist_id` - remove playlist
+* `GET /api/user/:userId/playlists` - returns all playlists
+* `GET /api/user/:userId/playlists/:playlistId` - returns specific playlist
+* `POST /api/user/:userId/playlists` - create playlist
+* `PATCH /api/user/:userId/playlists/:playlistId` - edit playlist
+* `DELETE /api/user/userId/playlists/:playlistId` - remove playlist
 
 ### `albums`
 
 * `GET /api/albums` - returns all albums
-* `GET /api/album/:album_id` - returns specific albums
+* `GET /api/album/:albumId` - returns specific albums
 
 Things to discuss:
 - Playlists: Should be `user/:userId/playlists`? Current user would normally have `collection/playlists`, would it be better to change it to `users/${current_user.id}/playlists`? Maybe under the hood it could be `users/${current_user.id}/playlists` but if it's the current user's playlists it could be `collection/playlists`?
