@@ -7,6 +7,7 @@ id              | integer   | not null, primary key
 title           | string    | not null
 year            | string    | not null
 artist_id       | integer   | not null, foreign key
+album_type      | string    | default: 'Album'
 album_cover_url | string    | not null
 created_at      | datetime  | not null
 updated_at      | datetime  | not null
@@ -63,7 +64,6 @@ column name     | data type | details
 :---------------|:---------:|-----------------------:
 id              | integer   | not null, primary key
 title           | string    | not null
-artist_id       | integer   | not null, indexed, foreign key
 album_id        | integer   | not null, indexed, foreign key
 year            | string    | not null
 ord             | integer   | not null
